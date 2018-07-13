@@ -2,7 +2,7 @@ Load the trained model (download the model architecture and weights [here](http:
 ```
 from CES import init_model
 K.clear_session()
-model, params = init_model("path_to_VCP_without_extension")  % eg. "models/VCP"
+model, params = init_model("path_to_VCP_without_extension")  % e.g. "models/VCP"
 ```
 
 Define you own VCP model:
@@ -16,7 +16,7 @@ params['timesteps'] = [1, 20]  % The autoencoder sees N=1 inputs before starting
 
 % Init your model:
 model = VCP(params=params,
-	    	save_filepath="your_destination_folder")
+	    save_filepath=params['log_dir'])
 ```
 
 Train the VCP model, either from scratch or from a pre-loaded model:
