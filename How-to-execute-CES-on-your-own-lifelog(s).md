@@ -32,6 +32,12 @@ prediction = boundary_prediction(embedded_seqFfromP,
                                  order=5)
 ```
 
+6. Create a csv file with as many rows as events, with each event's frames IDs in the corresponding row:
+```
+from testing_utils import write_csv
+write_csv("events.csv", prediction, features[:, :4], dataset)
+```
+
 5. If ground truth is available, you can evaluate the performance:
 ```
 import numpy as np
